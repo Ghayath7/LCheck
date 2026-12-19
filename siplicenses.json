@@ -1,1 +1,6 @@
-
+{
+  "v": 1,
+  "entries": [
+    {"id": "ANY", "name": "Shared license", "issued": "202612192243", "expires": "20270318", "gen": 1, "sig": "Z0kp7K/JDaAdvPRg/SSylHRQeYVm/7AkffAVadm8Iy5eFv7rQyBoxkN5xAUv7zO2//8qjPqzxXrGK8hC8KkFy54fuBp9ftPo/HU2lGD6Y3ce1tV34dlSWMdBvqs7dq28fz2Xjy4xeYTy0oJ77i5Kx33ZxJvgb2s35saXSTxYGvRydApNzQCvY4/v+4GUYzc6VTyetI8/61Pg5ahSjh9wszJ8pfsX0c8yrBLKMWIALhwj3xdfAWYrabE7Ig175WaUf/3KnwVkXBkx7SWMIR2OkTKkdujsRb4TVqYaORu9t1cCDlrLCJwK8YEWm6GuijWGIiNT7EVAELujITolyQebbg=="}
+  ]
+}
