@@ -14,6 +14,11 @@
       "fp": "22bda2f2996d648e53ea3767081362351b24efcf288bb44d8f9aacf99a72c159",
       "expires": "2026-12-31",
       "sig": "134cd08eced48971226736f64c5fd9fddeaf65c14e06b4a3d8248c84cc725ce3"
+    },
+    {
+      "fp": "17765e9b96e51a41280f4d67051ae6762b8fbf9d6830d015d432ad24c7f45013",
+      "expires": "2027-12-30",
+      "sig": "308bead097d3b97b9e46772478e4251c355a51dd64c1c1c3577db99c36d56833"
     }
   ]
 }
